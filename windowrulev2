@@ -1,0 +1,3 @@
+windowrule = rule, class
+# OR if it's a v2 rule:
+windowrulev2 = float, class:(kitty)
